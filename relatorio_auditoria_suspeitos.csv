@@ -1,0 +1,318 @@
+id_cliente,profissao,escolaridade,renda_mensal,tipo_financiamento,seguro_vida_valor_unico,seguro_residencial_valor,agencia
+29d9a336,Pedreiro,Fundamental,16675.16,Aquisição de Imóvel Usado,3200.0,787.64,1003
+f7301d95,Pedreiro,Fundamental,9715.34,Construção,3200.0,0.0,1013
+12c71b99,Pedreiro,Fundamental,9169.9,Aquisição de Imóvel Novo,3200.0,454.01,1042
+3fea7122,Pedreiro,Fundamental,11051.16,Construção,3200.0,0.0,1006
+244fdf00,Pedreiro,Médio,12896.27,Aquisição de Imóvel Novo,3200.0,637.17,1020
+75e541b6,Pedreiro,Médio,14885.77,Reforma/Ampliação,3200.0,425.65,1010
+89c75d81,Pedreiro,Fundamental,6199.7,Construção,3200.0,0.0,1044
+49aa5482,Pedreiro,Fundamental,2646.01,Reforma/Ampliação,3200.0,567.44,1011
+aaca66c6,Caminhoneiro,Fundamental,12133.36,Construção,3200.0,0.0,1028
+22fb2790,Pedreiro,Fundamental,10525.15,Construção,3200.0,0.0,1029
+c27916ef,Caminhoneiro,Fundamental,14648.77,Aquisição de Imóvel Usado,3200.0,747.44,1013
+3b0c96c0,Pedreiro,Médio,4981.11,Reforma/Ampliação,3200.0,828.87,1003
+97c9029a,Caminhoneiro,Médio,17307.69,Aquisição de Imóvel Novo,3200.0,345.85,1032
+8f22cc51,Autônomo,Médio,14680.1,Aquisição de Imóvel Novo,3200.0,392.7,1001
+774e6320,Caminhoneiro,Fundamental,7802.67,Aquisição de Imóvel Novo,3200.0,591.49,1037
+67942487,Pedreiro,Fundamental,7338.97,Aquisição de Imóvel Novo,3200.0,776.36,1006
+05484b27,Pedreiro,Fundamental,6927.2,Aquisição de Imóvel Novo,3200.0,377.16,1034
+d01da019,Pedreiro,Fundamental,16073.12,Aquisição de Imóvel Usado,3200.0,731.63,1028
+1f121627,Caminhoneiro,Fundamental,9051.64,Construção,3200.0,0.0,1006
+e18c6971,Pedreiro,Médio,8104.91,Construção,3200.0,0.0,1049
+e9e373bc,Pedreiro,Fundamental,9733.59,Aquisição de Imóvel Novo,3200.0,460.36,1025
+1e18df21,Caminhoneiro,Fundamental,10428.65,Aquisição de Imóvel Usado,3200.0,363.66,1010
+ba352315,Pedreiro,Fundamental,5883.23,Construção,3200.0,0.0,1006
+2dc7aad9,Pedreiro,Fundamental,3670.3,Aquisição de Imóvel Usado,3200.0,545.24,1022
+1d92da9b,Caminhoneiro,Médio,9189.56,Aquisição de Imóvel Novo,3200.0,332.15,1027
+19027357,Caminhoneiro,Médio,2826.4,Aquisição de Imóvel Novo,3200.0,748.59,1037
+cc4ac73b,Pedreiro,Fundamental,3371.82,Reforma/Ampliação,3200.0,692.54,1030
+ce2b0ba4,Pedreiro,Fundamental,10633.72,Aquisição de Imóvel Novo,3200.0,328.0,1015
+96ab9a82,Pedreiro,Médio,8923.66,Reforma/Ampliação,3200.0,359.99,1013
+51289821,Pedreiro,Fundamental,9509.08,Aquisição de Imóvel Novo,3200.0,538.43,1049
+d63077f9,Pedreiro,Médio,4920.54,Construção,3200.0,0.0,1025
+ce7e89be,Pedreiro,Fundamental,7300.22,Construção,3200.0,0.0,1014
+d7868290,Pedreiro,Fundamental,13222.55,Aquisição de Imóvel Novo,3200.0,446.17,1019
+545c3c4c,Pedreiro,Fundamental,13494.09,Reforma/Ampliação,3200.0,638.24,1005
+285b4f27,Caminhoneiro,Fundamental,12118.63,Aquisição de Imóvel Usado,3200.0,619.71,1027
+871d265f,Caminhoneiro,Fundamental,7708.11,Aquisição de Imóvel Novo,3200.0,468.63,1011
+485e946b,Pedreiro,Médio,4136.67,Construção,3200.0,0.0,1028
+02b90d7d,Pedreiro,Médio,12495.35,Construção,3200.0,0.0,1003
+58436b2d,Pedreiro,Médio,12387.48,Reforma/Ampliação,3200.0,556.49,1023
+80574883,Caminhoneiro,Fundamental,9613.58,Aquisição de Imóvel Usado,3200.0,523.32,1009
+228e0f14,Caminhoneiro,Fundamental,9608.27,Aquisição de Imóvel Usado,3200.0,329.99,1032
+dd74b0c8,Pedreiro,Fundamental,7362.78,Aquisição de Imóvel Novo,3200.0,404.9,1002
+2014bf30,Pedreiro,Médio,9727.8,Reforma/Ampliação,3200.0,424.77,1007
+2cb2793f,Caminhoneiro,Fundamental,9041.53,Aquisição de Imóvel Novo,3200.0,846.08,1048
+23e41218,Caminhoneiro,Fundamental,8686.05,Aquisição de Imóvel Usado,3200.0,339.61,1034
+3caf400c,Pedreiro,Fundamental,3947.82,Construção,3200.0,0.0,1027
+dc63edc6,Pedreiro,Médio,10330.7,Construção,3200.0,0.0,1033
+ec606ccd,Caminhoneiro,Fundamental,6532.45,Aquisição de Imóvel Novo,3200.0,418.86,1023
+624a8321,Autônomo,Fundamental,5437.1,Aquisição de Imóvel Novo,3200.0,708.63,1043
+4e59d6d1,Pedreiro,Fundamental,7710.48,Construção,3200.0,0.0,1009
+133d6e1e,Caminhoneiro,Fundamental,12729.75,Aquisição de Imóvel Novo,3200.0,897.75,1011
+3349d996,Caminhoneiro,Fundamental,3676.97,Reforma/Ampliação,3200.0,361.86,1036
+2c7c8c45,Pedreiro,Fundamental,10497.16,Construção,3200.0,0.0,1016
+95699d39,Pedreiro,Fundamental,15018.2,Aquisição de Imóvel Novo,3200.0,853.9,1023
+bb297b23,Pedreiro,Médio,5200.27,Construção,3200.0,0.0,1048
+fbf8d388,Pedreiro,Fundamental,9997.56,Construção,3200.0,0.0,1045
+82af52d0,Pedreiro,Médio,6153.08,Reforma/Ampliação,3200.0,550.73,1004
+f470bfec,Autônomo,Médio,16942.18,Aquisição de Imóvel Novo,3200.0,618.96,1038
+b45f7106,Pedreiro,Médio,12336.03,Construção,3200.0,0.0,1019
+7ddc1890,Caminhoneiro,Médio,9391.73,Aquisição de Imóvel Novo,3200.0,409.06,1031
+9928ce32,Pedreiro,Médio,10479.16,Aquisição de Imóvel Novo,3200.0,686.06,1036
+4bb80461,Caminhoneiro,Fundamental,16076.96,Construção,3200.0,0.0,1008
+84ff9e92,Caminhoneiro,Fundamental,12305.64,Aquisição de Imóvel Novo,3200.0,762.51,1003
+549e26a0,Caminhoneiro,Fundamental,17258.23,Aquisição de Imóvel Novo,3200.0,647.13,1040
+f6b9b6a4,Autônomo,Fundamental,13697.38,Aquisição de Imóvel Novo,3200.0,885.87,1034
+972e8822,Caminhoneiro,Médio,15131.57,Construção,3200.0,0.0,1019
+1fffd77b,Pedreiro,Médio,12024.53,Construção,3200.0,0.0,1003
+ffaa7017,Pedreiro,Fundamental,8002.44,Aquisição de Imóvel Novo,3200.0,341.96,1031
+5c3ad67c,Caminhoneiro,Médio,12951.71,Aquisição de Imóvel Usado,3200.0,482.81,1008
+4672102f,Pedreiro,Fundamental,12463.04,Construção,3200.0,0.0,1001
+0dde9d66,Pedreiro,Fundamental,5678.2,Aquisição de Imóvel Novo,3200.0,703.02,1031
+6c32cdb5,Pedreiro,Fundamental,8737.1,Aquisição de Imóvel Usado,3200.0,517.55,1037
+e4ca15ce,Pedreiro,Médio,14481.29,Aquisição de Imóvel Novo,3200.0,341.43,1002
+c3c88e42,Caminhoneiro,Médio,16960.83,Reforma/Ampliação,3200.0,422.45,1045
+7d57ed83,Caminhoneiro,Fundamental,17041.81,Aquisição de Imóvel Novo,3200.0,854.2,1009
+89709c07,Caminhoneiro,Fundamental,16927.51,Construção,3200.0,0.0,1039
+e9ff7223,Pedreiro,Fundamental,12198.07,Construção,3200.0,450.0,1042
+de2d951c,Caminhoneiro,Médio,9290.73,Construção,3200.0,0.0,1023
+ad57f50f,Autônomo,Fundamental,6630.73,Aquisição de Imóvel Usado,3200.0,405.22,1044
+917b36db,Caminhoneiro,Fundamental,3069.35,Aquisição de Imóvel Usado,3200.0,429.79,1008
+7f9ad19b,Pedreiro,Fundamental,3505.83,Construção,3200.0,0.0,1016
+26b45fa2,Autônomo,Fundamental,6427.38,Construção,3200.0,0.0,1003
+9dceb7bd,Caminhoneiro,Fundamental,14600.84,Reforma/Ampliação,3200.0,430.65,1011
+a3d0664a,Autônomo,Médio,14936.49,Aquisição de Imóvel Novo,3200.0,879.75,1021
+ff323c4d,Caminhoneiro,Médio,12592.79,Aquisição de Imóvel Novo,3200.0,452.38,1032
+ac4e8602,Caminhoneiro,Fundamental,14845.0,Construção,3200.0,450.0,1011
+63a9c2e7,Caminhoneiro,Fundamental,12875.55,Aquisição de Imóvel Novo,3200.0,724.07,1019
+a1002fa1,Autônomo,Fundamental,15740.25,Aquisição de Imóvel Novo,3200.0,349.43,1013
+ed326ec1,Pedreiro,Médio,17132.65,Construção,3200.0,0.0,1005
+ed474771,Pedreiro,Fundamental,11266.85,Reforma/Ampliação,3200.0,785.28,1016
+9b5b442e,Pedreiro,Médio,10134.02,Aquisição de Imóvel Novo,3200.0,761.13,1016
+d5690ac5,Caminhoneiro,Fundamental,13777.48,Reforma/Ampliação,3200.0,636.42,1024
+04f1dcf4,Autônomo,Médio,12161.65,Aquisição de Imóvel Novo,3200.0,597.29,1042
+ab23e470,Caminhoneiro,Fundamental,17188.17,Aquisição de Imóvel Usado,3200.0,754.31,1012
+c742e9b4,Caminhoneiro,Médio,8977.57,Aquisição de Imóvel Novo,3200.0,451.55,1029
+a855e06e,Caminhoneiro,Fundamental,8106.51,Aquisição de Imóvel Novo,3200.0,725.09,1035
+924e9c4c,Caminhoneiro,Médio,4347.76,Reforma/Ampliação,3200.0,731.45,1006
+3d35db5d,Caminhoneiro,Fundamental,7094.08,Aquisição de Imóvel Novo,3200.0,545.07,1015
+9ba12a6e,Pedreiro,Fundamental,9693.03,Aquisição de Imóvel Novo,3200.0,431.23,1036
+3db26952,Autônomo,Fundamental,3858.57,Reforma/Ampliação,3200.0,496.16,1046
+b4a06614,Pedreiro,Fundamental,12923.86,Aquisição de Imóvel Novo,3200.0,743.1,1004
+7a1a72b2,Pedreiro,Fundamental,6707.3,Reforma/Ampliação,3200.0,654.38,1048
+28273705,Caminhoneiro,Fundamental,11251.75,Reforma/Ampliação,3200.0,452.54,1042
+7207e0e5,Pedreiro,Fundamental,16596.16,Aquisição de Imóvel Novo,3200.0,873.27,1026
+31d32dd5,Autônomo,Médio,15798.3,Aquisição de Imóvel Usado,3200.0,448.72,1041
+0694a811,Caminhoneiro,Fundamental,3635.31,Construção,3200.0,450.0,1030
+21806127,Pedreiro,Médio,12985.96,Reforma/Ampliação,3200.0,646.31,1027
+5fcbde18,Pedreiro,Fundamental,12582.93,Reforma/Ampliação,3200.0,757.37,1040
+e83c1cb6,Pedreiro,Médio,15284.98,Construção,3200.0,0.0,1005
+eaa656c7,Caminhoneiro,Médio,4956.01,Reforma/Ampliação,3200.0,715.54,1027
+8fc7e364,Pedreiro,Fundamental,9631.82,Construção,3200.0,450.0,1014
+35a3e772,Pedreiro,Fundamental,16633.23,Aquisição de Imóvel Novo,3200.0,503.8,1002
+01da7723,Caminhoneiro,Fundamental,5342.78,Reforma/Ampliação,3200.0,816.49,1024
+b9237941,Pedreiro,Médio,10021.46,Reforma/Ampliação,3200.0,369.71,1039
+a36ba318,Pedreiro,Médio,7948.91,Construção,3200.0,0.0,1042
+f8ba4212,Pedreiro,Fundamental,7219.63,Aquisição de Imóvel Usado,3200.0,484.33,1022
+6195f932,Pedreiro,Médio,7527.36,Construção,3200.0,0.0,1021
+ad4e8d98,Caminhoneiro,Fundamental,13122.12,Construção,3200.0,0.0,1021
+b572bc1b,Caminhoneiro,Médio,15770.05,Construção,3200.0,450.0,1024
+09719472,Pedreiro,Médio,5597.54,Construção,3200.0,0.0,1020
+9d8fb7ff,Pedreiro,Médio,5592.33,Reforma/Ampliação,3200.0,474.88,1007
+f92b7984,Pedreiro,Fundamental,3461.57,Reforma/Ampliação,3200.0,599.58,1002
+771ffc66,Caminhoneiro,Médio,2624.13,Reforma/Ampliação,3200.0,449.77,1033
+1feaae65,Caminhoneiro,Fundamental,17639.24,Aquisição de Imóvel Usado,3200.0,408.86,1012
+67440058,Autônomo,Médio,10599.37,Aquisição de Imóvel Novo,3200.0,343.85,1017
+6dfc43ed,Autônomo,Médio,2771.5,Aquisição de Imóvel Usado,3200.0,318.23,1007
+6653f90b,Caminhoneiro,Médio,15294.32,Construção,3200.0,450.0,1002
+e0040445,Pedreiro,Médio,14540.73,Construção,3200.0,0.0,1036
+d875832a,Caminhoneiro,Fundamental,7951.66,Aquisição de Imóvel Novo,3200.0,454.98,1012
+011f49ef,Caminhoneiro,Médio,17088.83,Construção,3200.0,0.0,1000
+9730a8c1,Caminhoneiro,Fundamental,16579.66,Reforma/Ampliação,3200.0,548.19,1048
+d7055d14,Caminhoneiro,Médio,8010.71,Aquisição de Imóvel Novo,3200.0,527.37,1008
+4bfc7dfd,Autônomo,Fundamental,3110.97,Construção,3200.0,450.0,1012
+b19d9368,Pedreiro,Fundamental,8438.65,Aquisição de Imóvel Usado,3200.0,661.89,1025
+db3ed48d,Pedreiro,Fundamental,5094.08,Reforma/Ampliação,3200.0,381.47,1025
+51b5d70d,Pedreiro,Fundamental,15235.37,Aquisição de Imóvel Novo,3200.0,827.89,1029
+cedfc761,Pedreiro,Fundamental,8137.24,Reforma/Ampliação,3200.0,669.18,1018
+f9bdc304,Caminhoneiro,Fundamental,8882.37,Reforma/Ampliação,3200.0,783.84,1009
+d7401397,Pedreiro,Fundamental,10443.09,Aquisição de Imóvel Usado,3200.0,383.61,1042
+da3c05b6,Pedreiro,Médio,15559.28,Construção,3200.0,0.0,1044
+ab40f96b,Caminhoneiro,Médio,8822.18,Construção,3200.0,0.0,1043
+e931d48c,Pedreiro,Fundamental,5163.65,Aquisição de Imóvel Novo,3200.0,620.38,1039
+64017f73,Pedreiro,Médio,3770.47,Construção,3200.0,0.0,1000
+919d6d6c,Caminhoneiro,Fundamental,13339.76,Aquisição de Imóvel Novo,3200.0,741.02,1047
+32676b9b,Caminhoneiro,Fundamental,5799.86,Aquisição de Imóvel Novo,3200.0,491.75,1001
+27016a29,Pedreiro,Médio,3555.69,Construção,3200.0,0.0,1015
+16761395,Caminhoneiro,Médio,12181.52,Aquisição de Imóvel Usado,3200.0,682.99,1018
+6cb4467f,Autônomo,Médio,6336.41,Aquisição de Imóvel Novo,3200.0,484.07,1026
+becff8e3,Autônomo,Médio,10767.49,Aquisição de Imóvel Novo,3200.0,334.64,1019
+c562edd4,Autônomo,Fundamental,6666.36,Construção,3200.0,0.0,1020
+a256a2c0,Caminhoneiro,Fundamental,17191.78,Aquisição de Imóvel Usado,3200.0,709.07,1044
+28e3ea1a,Autônomo,Médio,15289.16,Construção,3200.0,0.0,1029
+8e0eb186,Caminhoneiro,Médio,14216.24,Reforma/Ampliação,3200.0,553.06,1018
+d2852a19,Caminhoneiro,Médio,3069.05,Reforma/Ampliação,3200.0,329.8,1049
+5faf80be,Autônomo,Médio,3660.89,Reforma/Ampliação,3200.0,796.79,1041
+6c4ee3c6,Autônomo,Fundamental,6151.62,Aquisição de Imóvel Novo,3200.0,482.69,1003
+d77b319f,Autônomo,Fundamental,13661.58,Construção,3200.0,0.0,1017
+9d2c4d1d,Pedreiro,Médio,7618.76,Reforma/Ampliação,3200.0,878.1,1025
+2768379a,Caminhoneiro,Fundamental,17401.96,Reforma/Ampliação,3200.0,677.78,1012
+fa385f5f,Pedreiro,Fundamental,15658.32,Reforma/Ampliação,3200.0,855.64,1049
+e9620bc1,Autônomo,Fundamental,4640.94,Reforma/Ampliação,3200.0,847.04,1008
+4409a51b,Pedreiro,Médio,11198.95,Aquisição de Imóvel Novo,3200.0,625.53,1038
+2a4d1e72,Caminhoneiro,Fundamental,4260.14,Aquisição de Imóvel Usado,3200.0,484.67,1000
+7f1b24c9,Autônomo,Fundamental,14096.85,Aquisição de Imóvel Usado,3200.0,642.7,1015
+16209875,Caminhoneiro,Fundamental,13692.02,Aquisição de Imóvel Usado,3200.0,897.38,1029
+eb367d14,Autônomo,Fundamental,7171.57,Reforma/Ampliação,3200.0,518.17,1035
+d1df2b6e,Pedreiro,Médio,5965.74,Reforma/Ampliação,3200.0,493.61,1015
+cb136105,Autônomo,Médio,10523.26,Construção,3200.0,0.0,1039
+df76921b,Pedreiro,Fundamental,14969.67,Aquisição de Imóvel Novo,3200.0,628.82,1047
+c4c90b2c,Pedreiro,Fundamental,6770.99,Aquisição de Imóvel Novo,3200.0,515.15,1003
+4c64834e,Autônomo,Médio,16080.98,Construção,3200.0,0.0,1017
+2a4dc765,Pedreiro,Médio,12830.18,Aquisição de Imóvel Novo,3200.0,800.19,1039
+554c36ec,Autônomo,Fundamental,15290.61,Aquisição de Imóvel Usado,3200.0,381.1,1003
+52a33ec6,Pedreiro,Fundamental,4052.4,Construção,3200.0,450.0,1001
+1ac0eb74,Pedreiro,Fundamental,11906.6,Reforma/Ampliação,3200.0,392.49,1048
+a12446fa,Caminhoneiro,Médio,12485.3,Construção,3200.0,0.0,1033
+92cfc365,Autônomo,Fundamental,6112.19,Reforma/Ampliação,3200.0,509.75,1030
+6499a4d6,Caminhoneiro,Médio,15899.64,Reforma/Ampliação,3200.0,810.35,1047
+9b0b4471,Pedreiro,Médio,13370.05,Reforma/Ampliação,3200.0,475.45,1032
+f4dfdbc2,Pedreiro,Fundamental,15612.46,Reforma/Ampliação,3200.0,434.75,1010
+aef0290b,Autônomo,Fundamental,14104.42,Aquisição de Imóvel Usado,3200.0,605.22,1032
+4f98ea7f,Caminhoneiro,Médio,15808.3,Aquisição de Imóvel Usado,3200.0,497.14,1005
+11811d01,Autônomo,Médio,14526.1,Aquisição de Imóvel Usado,3200.0,323.25,1007
+9b1a5008,Caminhoneiro,Médio,10365.75,Reforma/Ampliação,3200.0,635.91,1039
+6f0642b0,Caminhoneiro,Fundamental,9196.16,Construção,3200.0,450.0,1027
+8cda9369,Autônomo,Fundamental,14370.81,Aquisição de Imóvel Usado,3200.0,409.47,1024
+1dba3186,Caminhoneiro,Fundamental,12688.98,Reforma/Ampliação,3200.0,752.41,1044
+39e25c7a,Caminhoneiro,Médio,2992.57,Construção,3200.0,450.0,1000
+5b83f80e,Caminhoneiro,Fundamental,4458.99,Aquisição de Imóvel Usado,3200.0,316.71,1001
+9f359bd8,Pedreiro,Médio,13201.12,Aquisição de Imóvel Novo,3200.0,606.99,1042
+80460da5,Pedreiro,Médio,13725.95,Construção,3200.0,0.0,1036
+5701c66c,Autônomo,Médio,5131.27,Aquisição de Imóvel Usado,3200.0,847.68,1004
+fca95a44,Autônomo,Médio,8782.54,Construção,3200.0,0.0,1014
+a58657f7,Caminhoneiro,Médio,11752.65,Construção,3200.0,0.0,1041
+f2ddc349,Caminhoneiro,Fundamental,4120.8,Construção,3200.0,0.0,1030
+8ac51684,Caminhoneiro,Fundamental,2711.42,Aquisição de Imóvel Novo,3200.0,607.38,1036
+09ddfe05,Pedreiro,Fundamental,17566.08,Aquisição de Imóvel Novo,3200.0,435.19,1041
+249597d4,Autônomo,Médio,2979.81,Construção,3200.0,0.0,1029
+ff357fc5,Pedreiro,Fundamental,10073.97,Construção,3200.0,0.0,1016
+444b5c13,Pedreiro,Médio,10638.26,Reforma/Ampliação,3200.0,606.58,1047
+33562ec4,Pedreiro,Médio,14814.99,Reforma/Ampliação,3200.0,700.11,1030
+9ba2e4ca,Caminhoneiro,Fundamental,17645.12,Aquisição de Imóvel Usado,3200.0,742.73,1025
+a5579c26,Autônomo,Fundamental,3229.45,Construção,3200.0,0.0,1000
+62f4a377,Autônomo,Pós-graduação,10212.27,Construção,3200.0,450.0,1013
+31384fc6,Pedreiro,Fundamental,16468.25,Reforma/Ampliação,3200.0,831.82,1004
+cdc58108,Pedreiro,Médio,5898.75,Construção,3200.0,450.0,1016
+99962fb1,Pedreiro,Fundamental,5469.69,Reforma/Ampliação,3200.0,751.06,1004
+0cda2569,Caminhoneiro,Médio,14447.1,Construção,3200.0,0.0,1030
+a00775cb,Pedreiro,Fundamental,2542.02,Construção,3200.0,0.0,1048
+a29532df,Pedreiro,Médio,17405.0,Aquisição de Imóvel Usado,3200.0,416.97,1039
+eb707f9f,Pedreiro,Fundamental,2692.26,Construção,3200.0,0.0,1040
+bbb34710,Autônomo,Médio,4332.39,Construção,3200.0,450.0,1022
+957619ab,Caminhoneiro,Fundamental,5853.16,Construção,3200.0,0.0,1003
+e51584eb,Autônomo,Médio,10202.93,Aquisição de Imóvel Novo,3200.0,538.31,1037
+97cd025e,Caminhoneiro,Médio,10860.35,Reforma/Ampliação,3200.0,315.91,1031
+97dfcb81,Pedreiro,Fundamental,17682.41,Reforma/Ampliação,3200.0,584.08,1032
+a66f3a3c,Pedreiro,Fundamental,12941.5,Aquisição de Imóvel Usado,3200.0,557.77,1039
+2227466b,Autônomo,Fundamental,15165.49,Reforma/Ampliação,3200.0,731.07,1005
+63a062c1,Caminhoneiro,Médio,7281.26,Reforma/Ampliação,3200.0,797.09,1042
+f6f96a33,Caminhoneiro,Fundamental,15388.88,Construção,3200.0,0.0,1023
+7265f073,Caminhoneiro,Fundamental,10549.35,Reforma/Ampliação,3200.0,531.33,1013
+902e1eb3,Autônomo,Médio,16905.82,Construção,3200.0,450.0,1047
+ca689645,Autônomo,Pós-graduação,11015.92,Construção,3200.0,450.0,1046
+aa6da34b,Pedreiro,Fundamental,5171.41,Aquisição de Imóvel Usado,3200.0,397.31,1031
+bc7aff32,Caminhoneiro,Médio,6378.9,Construção,3200.0,0.0,1043
+6a0ce6df,Pedreiro,Médio,4809.5,Reforma/Ampliação,3200.0,773.17,1018
+a7641f1e,Pedreiro,Médio,2773.5,Aquisição de Imóvel Novo,3200.0,511.03,1042
+826831df,Autônomo,Médio,9823.99,Construção,3200.0,0.0,1025
+955e87c7,Caminhoneiro,Fundamental,5443.07,Aquisição de Imóvel Usado,3200.0,711.91,1041
+454d6ace,Pedreiro,Médio,8212.16,Reforma/Ampliação,3200.0,422.22,1028
+18b9eeb1,Caminhoneiro,Fundamental,15654.38,Aquisição de Imóvel Usado,3200.0,785.62,1034
+32dd53a2,Caminhoneiro,Fundamental,9259.09,Reforma/Ampliação,3200.0,654.48,1021
+c133a9df,Caminhoneiro,Médio,10254.5,Reforma/Ampliação,3200.0,354.86,1024
+59d0a133,Pedreiro,Médio,11837.97,Construção,3200.0,0.0,1006
+a9e40e6b,Pedreiro,Fundamental,11785.19,Construção,3200.0,0.0,1005
+41ab0f2a,Pedreiro,Fundamental,8556.7,Construção,3200.0,0.0,1041
+d28a892b,Pedreiro,Fundamental,16649.83,Aquisição de Imóvel Usado,3200.0,794.17,1026
+241a8b5d,Caminhoneiro,Médio,5005.91,Reforma/Ampliação,3200.0,574.94,1016
+589f22f4,Caminhoneiro,Fundamental,4250.62,Aquisição de Imóvel Novo,3200.0,508.76,1046
+5c313d43,Pedreiro,Médio,17346.37,Construção,3200.0,0.0,1017
+82e1a193,Caminhoneiro,Fundamental,14468.36,Aquisição de Imóvel Novo,3200.0,443.79,1027
+a4314883,Pedreiro,Fundamental,5480.89,Aquisição de Imóvel Usado,3200.0,592.1,1011
+affbdecc,Caminhoneiro,Fundamental,4525.43,Aquisição de Imóvel Usado,3200.0,731.22,1026
+5c804e4d,Caminhoneiro,Fundamental,16125.61,Reforma/Ampliação,3200.0,396.46,1035
+6acea65d,Pedreiro,Fundamental,3021.01,Aquisição de Imóvel Usado,3200.0,489.11,1026
+c8e8f756,Pedreiro,Fundamental,16380.61,Aquisição de Imóvel Novo,3200.0,491.59,1013
+05d48a2c,Autônomo,Médio,6931.46,Reforma/Ampliação,3200.0,549.27,1019
+2c3ac45c,Pedreiro,Fundamental,13748.75,Reforma/Ampliação,3200.0,598.82,1026
+bc320407,Autônomo,Fundamental,11650.39,Aquisição de Imóvel Usado,3200.0,823.99,1046
+cc3a7e93,Pedreiro,Fundamental,7064.22,Reforma/Ampliação,3200.0,891.22,1022
+af0afa98,Caminhoneiro,Fundamental,10842.41,Reforma/Ampliação,3200.0,377.53,1029
+2c0a9a98,Autônomo,Fundamental,9313.23,Construção,3200.0,0.0,1047
+4c210f00,Autônomo,Médio,14162.17,Aquisição de Imóvel Novo,3200.0,566.34,1044
+d4ffebd9,Pedreiro,Fundamental,16017.92,Reforma/Ampliação,3200.0,313.81,1041
+bbb664f6,Pedreiro,Médio,13741.95,Aquisição de Imóvel Usado,3200.0,424.23,1032
+a82f8af2,Pedreiro,Fundamental,17207.73,Aquisição de Imóvel Usado,3200.0,710.54,1046
+9b842026,Pedreiro,Fundamental,16953.81,Aquisição de Imóvel Novo,3200.0,859.28,1009
+c5d59118,Caminhoneiro,Fundamental,17869.62,Construção,3200.0,0.0,1004
+a9fce430,Autônomo,Fundamental,3956.86,Reforma/Ampliação,3200.0,587.67,1013
+2088b49d,Caminhoneiro,Médio,15256.25,Aquisição de Imóvel Usado,3200.0,452.01,1026
+b6399101,Pedreiro,Fundamental,12598.55,Reforma/Ampliação,3200.0,306.97,1017
+27dde015,Pedreiro,Fundamental,17652.64,Aquisição de Imóvel Usado,3200.0,333.7,1014
+3b4f2103,Autônomo,Médio,16207.32,Aquisição de Imóvel Novo,3200.0,346.49,1008
+54471285,Caminhoneiro,Médio,16655.23,Reforma/Ampliação,3200.0,721.18,1015
+a656faf0,Pedreiro,Médio,16324.34,Aquisição de Imóvel Usado,3200.0,426.48,1033
+888bad97,Pedreiro,Fundamental,5042.99,Aquisição de Imóvel Novo,3200.0,612.07,1014
+d3a7c7fb,Caminhoneiro,Médio,11063.96,Reforma/Ampliação,3200.0,363.28,1022
+c865a81f,Autônomo,Fundamental,15213.93,Reforma/Ampliação,3200.0,607.72,1033
+df19fdda,Pedreiro,Fundamental,14360.5,Construção,3200.0,0.0,1024
+96b44328,Pedreiro,Médio,7262.2,Aquisição de Imóvel Novo,3200.0,650.73,1046
+a4ad50e3,Autônomo,Médio,17942.07,Construção,3200.0,0.0,1039
+d71d9a0f,Caminhoneiro,Médio,9742.55,Reforma/Ampliação,3200.0,675.63,1026
+ecb2fb5f,Caminhoneiro,Médio,6371.03,Aquisição de Imóvel Usado,3200.0,751.06,1001
+10b051b4,Autônomo,Médio,7057.69,Reforma/Ampliação,3200.0,759.21,1003
+71977fb8,Pedreiro,Médio,16000.02,Reforma/Ampliação,3200.0,348.07,1019
+89f58460,Caminhoneiro,Fundamental,10425.76,Reforma/Ampliação,3200.0,472.35,1041
+6539a9b1,Pedreiro,Médio,8045.92,Aquisição de Imóvel Usado,3200.0,780.35,1033
+c942c87d,Pedreiro,Médio,6868.29,Aquisição de Imóvel Novo,3200.0,311.67,1030
+74ffd6dd,Autônomo,Médio,15027.65,Aquisição de Imóvel Usado,3200.0,821.37,1001
+e4f7a868,Autônomo,Médio,10245.09,Aquisição de Imóvel Usado,3200.0,782.98,1036
+ed41037a,Caminhoneiro,Fundamental,15885.13,Aquisição de Imóvel Novo,3200.0,698.65,1028
+b05af275,Pedreiro,Médio,13644.36,Reforma/Ampliação,3200.0,655.79,1014
+35e06618,Pedreiro,Fundamental,15138.0,Aquisição de Imóvel Novo,3200.0,876.83,1017
+64483ee6,Autônomo,Fundamental,7822.36,Construção,3200.0,0.0,1018
+cacc2d15,Pedreiro,Médio,17701.46,Construção,3200.0,0.0,1034
+71784b3e,Autônomo,Médio,5745.8,Aquisição de Imóvel Novo,3200.0,405.62,1049
+224508ff,Pedreiro,Fundamental,7195.65,Aquisição de Imóvel Usado,3200.0,820.86,1024
+62ac0c58,Autônomo,Fundamental,11580.06,Aquisição de Imóvel Novo,3200.0,333.68,1034
+0973397e,Pedreiro,Médio,3226.2,Aquisição de Imóvel Usado,3200.0,580.18,1005
+501085c9,Médico,Superior,4785.54,Construção,3200.0,450.0,1046
+a41b6378,Pedreiro,Médio,13769.38,Reforma/Ampliação,3200.0,397.82,1031
+c7ccb0ac,Autônomo,Médio,14112.01,Reforma/Ampliação,3200.0,599.33,1021
+06f7a790,Caminhoneiro,Médio,4383.18,Aquisição de Imóvel Novo,3200.0,400.16,1046
+02b9c689,Engenheiro,Superior,8966.05,Construção,3200.0,450.0,1022
+de74487a,Caminhoneiro,Fundamental,3037.43,Construção,3200.0,0.0,1035
+144a72a8,Caminhoneiro,Superior,12978.81,Construção,3200.0,450.0,1010
+8863f944,Pedreiro,Fundamental,13429.66,Construção,0.0,450.0,1049
+4ae33f40,Médico,Superior,10607.81,Construção,0.0,450.0,1029
+a7ce453a,Autônomo,Médio,13887.98,Construção,0.0,450.0,1032
+dd00cde7,Autônomo,Pós-graduação,3268.89,Construção,0.0,450.0,1025
+ce048c14,Engenheiro,Pós-graduação,4141.54,Construção,0.0,450.0,1021
+65dd0be9,Bancário,Superior,13692.1,Construção,0.0,450.0,1038
+86ecdd21,Médico,Superior,11476.51,Construção,0.0,450.0,1041
+65880cf9,Bancário,Superior,9905.0,Construção,0.0,450.0,1040
+8652d453,Médico,Superior,16479.7,Construção,0.0,450.0,1036
+f9d9cc29,Advogado,Superior,14070.62,Construção,0.0,450.0,1021
+a344d925,Bancário,Superior,15555.87,Construção,0.0,450.0,1001
+3f4e3222,Bancário,Pós-graduação,6892.14,Construção,0.0,450.0,1002
+f13b0017,Advogado,Superior,5316.71,Construção,0.0,450.0,1001
+393fc5be,Advogado,Superior,8973.84,Construção,0.0,450.0,1018
+4c2c43ef,Bancário,Pós-graduação,6090.91,Construção,0.0,450.0,1042
+84dbcf1f,Advogado,Pós-graduação,12771.3,Construção,0.0,450.0,1014
+8d2ddc07,Bancário,Superior,16100.79,Construção,0.0,450.0,1042
+9babde8f,Advogado,Pós-graduação,3395.6,Construção,0.0,450.0,1045
+26d5c295,Bancário,Superior,6995.45,Construção,0.0,450.0,1005
+2d3fea49,Advogado,Pós-graduação,15681.66,Construção,0.0,450.0,1043
+719d83a0,Bancário,Superior,11780.07,Construção,0.0,450.0,1013
